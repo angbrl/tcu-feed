@@ -5,7 +5,7 @@
   <link>https://pesquisa.apps.tcu.gov.br</link>
   <description>Atos do Tribunal de Contas da União (Portal do TCU | Normativos do TCU). Fonte: Pesquisa Integrada do TCU (pesquisa.apps.tcu.gov.br). Data de referência: data do ato normativo.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 03 Dec 2026 10:01:37 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 15:40:17 -0300</lastBuildDate>
   <generator>tcu_rss_multifeed.py</generator>
   <item>
     <title>Portaria TCU n° 175/2026</title>
@@ -29,6 +29,21 @@
     <pubDate>Wed, 02 Dec 2026 09:00:00 -0000</pubDate>
     <description>[Portaria n° 8/2026 | Vigente | Vigência 02/12/2026] Designa servidores para acompanhar e fiscalizar a execução do Contrato nº 38/2026, celebrado com a empresa ROXY ENTRETENIMENTO LTDA. Tema: Gestão Tags: Fiscal, Contrato administrativo Unidades autoras: SEGEPRES Documento: https://contas.tcu.gov.br/sisdoc/ObterDocumentoSisdoc?codArqCatalogado=81537275</description>
     <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Portaria n° 8/2026 | Vigente | Vigência 02/12/2026] Designa servidores para acompanhar e fiscalizar a execução do Contrato nº 38/2026, celebrado com a empresa ROXY ENTRETENIMENTO LTDA. Tema: Gestão Tags: Fiscal, Contrato administrativo Unidades autoras: SEGEPRES Documento: https://contas.tcu.gov.br/sisdoc/ObterDocumentoSisdoc?codArqCatalogado=81537275</p></section>]]></content:encoded>
+    <category>Tribunal de Contas da União</category>
+    <category domain="origem">TCU ‒ Normativos do TCU</category>
+    <category>Portaria</category>
+    <category>Tipo: Portaria</category>
+    <category>Situação: Vigente</category>
+    <category>Tema: Gestão</category>
+    <category>Nota de data: data do ato normativo</category>
+  </item>
+  <item>
+    <title>Portaria TCU n° 178/2026</title>
+    <link>https://pesquisa.apps.tcu.gov.br/redireciona/norma/NORMA-52178</link>
+    <guid isPermaLink="false">tcu|norma|NORMA-52178</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 -0000</pubDate>
+    <description>[Portaria n° 178/2026 | Vigente | Vigência 03/12/2026] Restabelece parcialmente limite para empenho e movimentação financeira nos termos do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000, combinado com o art. 73 da Lei nº 15.321, de 31 de dezembro de 2025 (LDO 2026), e dá outras providências. Tema: Gestão Tags: Alteração, Empenho parcial, Execução financeira Unidades autoras: TCU Documento: https://contas.tcu.gov.br/sisdoc/ObterDocumentoSisdoc?codArqCatalogado=81548681</description>
+    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Portaria n° 178/2026 | Vigente | Vigência 03/12/2026] Restabelece parcialmente limite para empenho e movimentação financeira nos termos do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000, combinado com o art. 73 da Lei nº 15.321, de 31 de dezembro de 2025 (LDO 2026), e dá outras providências. Tema: Gestão Tags: Alteração, Empenho parcial, Execução financeira Unidades autoras: TCU Documento: https://contas.tcu.gov.br/sisdoc/ObterDocumentoSisdoc?codArqCatalogado=81548681</p></section>]]></content:encoded>
     <category>Tribunal de Contas da União</category>
     <category domain="origem">TCU ‒ Normativos do TCU</category>
     <category>Portaria</category>
@@ -1489,21 +1504,6 @@
     <category>Portaria</category>
     <category>Tipo: Portaria</category>
     <category>Situação: Vigente</category>
-    <category>Tema: Gestão</category>
-    <category>Nota de data: data do ato normativo</category>
-  </item>
-  <item>
-    <title>Portaria DIADI n° 195/2026</title>
-    <link>https://pesquisa.apps.tcu.gov.br/redireciona/norma/NORMA-51099</link>
-    <guid isPermaLink="false">tcu|norma|NORMA-51099</guid>
-    <pubDate>Fri, 09 Oct 2026 09:00:00 -0000</pubDate>
-    <description>[Portaria n° 195/2026 | Revogada expressamente | Vigência 13/10/2026] Designação para FC Tema: Gestão Tags: Função de confiança, Indicação Unidades autoras: SEGEDAM Documento: https://contas.tcu.gov.br/sisdoc/ObterDocumentoSisdoc?codArqCatalogado=81242464</description>
-    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Portaria n° 195/2026 | Revogada expressamente | Vigência 13/10/2026] Designação para FC Tema: Gestão Tags: Função de confiança, Indicação Unidades autoras: SEGEDAM Documento: https://contas.tcu.gov.br/sisdoc/ObterDocumentoSisdoc?codArqCatalogado=81242464</p></section>]]></content:encoded>
-    <category>Tribunal de Contas da União</category>
-    <category domain="origem">TCU ‒ Normativos do TCU</category>
-    <category>Portaria</category>
-    <category>Tipo: Portaria</category>
-    <category>Situação: Revogada expressamente</category>
     <category>Tema: Gestão</category>
     <category>Nota de data: data do ato normativo</category>
   </item>
