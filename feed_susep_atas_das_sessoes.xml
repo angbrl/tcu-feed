@@ -5,8 +5,21 @@
   <link>https://pesquisa.apps.tcu.gov.br</link>
   <description>Atos do Tribunal de Contas da União (Portal do TCU | Atas das Sessões). Fonte: Pesquisa Integrada do TCU (pesquisa.apps.tcu.gov.br). Data de referência: data de expedição da ata.</description>
   <language>pt-br</language>
-  <lastBuildDate>Mon, 14 Dec 2026 14:50:06 -0300</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:08:43 -0300</lastBuildDate>
   <generator>tcu_rss_multifeed.py</generator>
+  <item>
+    <title>ATA Nº 48/2026 ‒ TCU ‒ PLENÁRIO</title>
+    <link>https://pesquisa.apps.tcu.gov.br/redireciona/ata-sessao/ATA-SESSAO-482026001</link>
+    <guid isPermaLink="false">tcu|ata-sessao|ATA-SESSAO-482026001</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 -0000</pubDate>
+    <description>[Ata de Sessão 48/2026 | Plenário | Expedição 02/12/2026]</description>
+    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Ata de Sessão 48/2026 | Plenário | Expedição 02/12/2026]</p></section>]]></content:encoded>
+    <category>Tribunal de Contas da União</category>
+    <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Atas das Sessões</category>
+    <category>Ata de Sessão</category>
+    <category>Colegiado: Plenário</category>
+    <category>Nota de data: data de expedição da ata</category>
+  </item>
   <item>
     <title>ATA Nº 33/2026 ‒ TCU ‒ 2ª CÂMARA</title>
     <link>https://pesquisa.apps.tcu.gov.br/redireciona/ata-sessao/ATA-SESSAO-332026201</link>
@@ -252,19 +265,6 @@
     <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Atas das Sessões</category>
     <category>Ata de Sessão</category>
     <category>Colegiado: 1ª Câmara</category>
-    <category>Nota de data: data de expedição da ata</category>
-  </item>
-  <item>
-    <title>ATA Nº 6/2026 ‒ TCU ‒ PLENÁRIO</title>
-    <link>https://pesquisa.apps.tcu.gov.br/redireciona/ata-sessao/ATA-SESSAO-62026001</link>
-    <guid isPermaLink="false">tcu|ata-sessao|ATA-SESSAO-62026001</guid>
-    <pubDate>Wed, 04 Mar 2026 09:00:00 -0000</pubDate>
-    <description>[Ata de Sessão 6/2026 | Plenário | Expedição 04/03/2026]</description>
-    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Ata de Sessão 6/2026 | Plenário | Expedição 04/03/2026]</p></section>]]></content:encoded>
-    <category>Tribunal de Contas da União</category>
-    <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Atas das Sessões</category>
-    <category>Ata de Sessão</category>
-    <category>Colegiado: Plenário</category>
     <category>Nota de data: data de expedição da ata</category>
   </item>
 </channel>
