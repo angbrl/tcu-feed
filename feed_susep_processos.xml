@@ -5,8 +5,20 @@
   <link>https://pesquisa.apps.tcu.gov.br</link>
   <description>Atos do Tribunal de Contas da União (Portal do TCU | Processos). Fonte: Pesquisa Integrada do TCU (pesquisa.apps.tcu.gov.br). Data de referência: data da última movimentação registrada no processo.</description>
   <language>pt-br</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:08:43 -0300</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 11:46:13 -0300</lastBuildDate>
   <generator>tcu_rss_multifeed.py</generator>
+  <item>
+    <title>PROCESSO TCU Nº 027.945/2026-0 ‒ SOLICITAÇÃO DE SOLUÇÃO CONSENSUAL</title>
+    <link>https://pesquisa.apps.tcu.gov.br/redireciona/processo/2794520260</link>
+    <guid isPermaLink="false">tcu|processo|PROCESSO-EXTERNO-81620090</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 -0000</pubDate>
+    <description>[Processo TCU 027.945/2026-0 | Solicitação de Solução Consensual | Aberto | Relator Vital do Rêgo] 027.945/2026-0 - Solicitação de Solução Consensual</description>
+    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Processo TCU 027.945/2026-0 | Solicitação de Solução Consensual | Aberto | Relator Vital do Rêgo] 027.945/2026-0 - Solicitação de Solução Consensual</p></section>]]></content:encoded>
+    <category>Tribunal de Contas da União</category>
+    <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Processos</category>
+    <category>Processo</category>
+    <category>Nota de data: data da última movimentação registrada no processo</category>
+  </item>
   <item>
     <title>PROCESSO TCU Nº 027.804/2026-7 ‒ SOLICITAÇÃO DE SOLUÇÃO CONSENSUAL</title>
     <link>https://pesquisa.apps.tcu.gov.br/redireciona/processo/2780420267</link>
@@ -194,18 +206,6 @@
     <pubDate>Wed, 08 Jul 2026 09:00:00 -0000</pubDate>
     <description>[Processo TCU 021.586/2025-0 | Aposentadoria | Aberto | Relator Marcos Bemquerer] 021.586/2025-0 - Aposentadoria</description>
     <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Processo TCU 021.586/2025-0 | Aposentadoria | Aberto | Relator Marcos Bemquerer] 021.586/2025-0 - Aposentadoria</p></section>]]></content:encoded>
-    <category>Tribunal de Contas da União</category>
-    <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Processos</category>
-    <category>Processo</category>
-    <category>Nota de data: data da última movimentação registrada no processo</category>
-  </item>
-  <item>
-    <title>PROCESSO TCU Nº 016.086/2025-2 ‒ APOSENTADORIA</title>
-    <link>https://pesquisa.apps.tcu.gov.br/redireciona/processo/1608620252</link>
-    <guid isPermaLink="false">tcu|processo|PROCESSO-EXTERNO-78629850</guid>
-    <pubDate>Wed, 01 Apr 2026 09:00:00 -0000</pubDate>
-    <description>[Processo TCU 016.086/2025-2 | Aposentadoria | Encerrado | Relator Walton Alencar Rodrigues] 016.086/2025-2 - Aposentadoria</description>
-    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>[Processo TCU 016.086/2025-2 | Aposentadoria | Encerrado | Relator Walton Alencar Rodrigues] 016.086/2025-2 - Aposentadoria</p></section>]]></content:encoded>
     <category>Tribunal de Contas da União</category>
     <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Processos</category>
     <category>Processo</category>
