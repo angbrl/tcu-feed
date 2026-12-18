@@ -5,8 +5,20 @@
   <link>https://pesquisa.apps.tcu.gov.br</link>
   <description>Atos do Tribunal de Contas da União (Portal do TCU | Atos de Pessoal). Fonte: Pesquisa Integrada do TCU (pesquisa.apps.tcu.gov.br). Data de referência: data de vigência do ato de pessoal.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 17 Dec 2026 11:46:13 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 09:10:07 -0300</lastBuildDate>
   <generator>tcu_rss_multifeed.py</generator>
+  <item>
+    <title>APOSENTADORIA 71395/2026</title>
+    <link>https://pesquisa.apps.tcu.gov.br/redireciona/ato-pessoal/ATO-PESSOAL-EPESSOAL-1266747</link>
+    <guid isPermaLink="false">tcu|ato-pessoal|ATO-PESSOAL-EPESSOAL-1266747</guid>
+    <pubDate>Thu, 01 Oct 2026 09:00:00 -0000</pubDate>
+    <description>XXX.004.340-XX-LUCIANE MARISA PEREIRA Unidade jurisdicionada responsável: Superintendência de Seguros Privados Aguardando manifestação - Controle Interno Início da vigência do Ato: 01/10/2026</description>
+    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>XXX.004.340-XX-LUCIANE MARISA PEREIRA Unidade jurisdicionada responsável: Superintendência de Seguros Privados Aguardando manifestação - Controle Interno Início da vigência do Ato: 01/10/2026</p></section>]]></content:encoded>
+    <category>Tribunal de Contas da União</category>
+    <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Atos de Pessoal</category>
+    <category>Aguardando manifestação - Controle Interno</category>
+    <category>Nota de data: data de vigência do ato de pessoal</category>
+  </item>
   <item>
     <title>ADMISSÃO 71766/2026</title>
     <link>https://pesquisa.apps.tcu.gov.br/redireciona/ato-pessoal/ATO-PESSOAL-EPESSOAL-1267139</link>
@@ -233,18 +245,6 @@
     <category>Tribunal de Contas da União</category>
     <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Atos de Pessoal</category>
     <category>Aguardando manifestação - Controle Interno</category>
-    <category>Nota de data: data de vigência do ato de pessoal</category>
-  </item>
-  <item>
-    <title>ADMISSÃO 45906/2026</title>
-    <link>https://pesquisa.apps.tcu.gov.br/redireciona/ato-pessoal/ATO-PESSOAL-EPESSOAL-1232294</link>
-    <guid isPermaLink="false">tcu|ato-pessoal|ATO-PESSOAL-EPESSOAL-1232294</guid>
-    <pubDate>Mon, 29 Dec 2025 09:00:00 -0000</pubDate>
-    <description>XXX.263.649-XX-RICARDO BOEIRA IVANOV Unidade jurisdicionada responsável: Superintendência de Seguros Privados Aguardando autuação do TCU - Tribunal de Contas da União Início da vigência do Ato: 29/12/2025</description>
-    <content:encoded><![CDATA[<section><h2>Resumo</h2><p>XXX.263.649-XX-RICARDO BOEIRA IVANOV Unidade jurisdicionada responsável: Superintendência de Seguros Privados Aguardando autuação do TCU - Tribunal de Contas da União Início da vigência do Ato: 29/12/2025</p></section>]]></content:encoded>
-    <category>Tribunal de Contas da União</category>
-    <category domain="origem">TCU ‒ pesquisa entidade (Susep) ‒ Atos de Pessoal</category>
-    <category>Aguardando autuação do TCU - Tribunal de Contas da União</category>
     <category>Nota de data: data de vigência do ato de pessoal</category>
   </item>
 </channel>
